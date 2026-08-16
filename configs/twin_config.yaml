@@ -1,0 +1,15 @@
+model:
+  d_in: 16
+  d_out: 12
+  d_model: 128
+  n_layers: 4
+  n_heads: 4
+  max_len: 64
+
+training:
+  epochs: 60
+  batch_size: 256
+  lr: 0.0003
+  weight_decay: 0.0001
+  window: 32
+  stride: 8

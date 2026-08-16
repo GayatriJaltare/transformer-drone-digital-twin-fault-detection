@@ -1,0 +1,16 @@
+# LOCKED settings -- produced the best tracking result (0.75 m).
+# Do not change without re-opening the tuning question.
+mppi:
+  horizon: 15
+  num_samples: 1500
+  sigma: 400.0
+  temperature: 0.8
+  hover_rpm_boost: 1.02
+  lookahead: 4
+
+cost_weights:
+  position_xy: 2.0
+  position_z: 3.0
+  velocity: 0.03
+  tilt: 0.2
+  out_of_box: 5.0

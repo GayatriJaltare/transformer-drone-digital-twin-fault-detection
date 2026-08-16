@@ -1,0 +1,10 @@
+collection:
+  episodes: 600
+  steps_per_episode: 240
+  control_freq_hz: 48
+  action_noise_std: 200      # CRITICAL: 800 drowns the control signal
+  targets_per_episode: 2
+  target_switch_range: [80, 160]
+  target_box:
+    xy: [-0.7, 0.7]
+    z: [0.4, 1.2]

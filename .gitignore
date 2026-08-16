@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.npz
+.DS_Store
+*.egg-info/
+# checkpoints tracked via Git LFS or linked externally:
+checkpoints/*.pt
