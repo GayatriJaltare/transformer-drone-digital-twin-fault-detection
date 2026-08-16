@@ -1,12 +1,8 @@
-# drone-twin
-
-**Transformer-Based Digital Twin for Quadrotor Dynamics Prediction, Control & Fault Detection**
+# Transformer-Based Digital Twin for Quadrotor Dynamics Prediction, Control & Fault Detection
 
 A GPT-style causal Transformer learns quadrotor flight dynamics from data and serves as a *digital twin* - used here for model-predictive control and, more successfully, for real-time fault detection.
 
 ---
-
-## TL;DR
 
 - A Transformer twin predicts drone dynamics to **3.5 cm** over a 20-step horizon.
 - Used inside MPPI for tracking, it works for ~6 s then hits *model exploitation* - a known limitation, honestly documented.
@@ -103,7 +99,7 @@ Open `notebooks/drone_twin_final.ipynb`, set runtime to T4 GPU, and Run All.
 
 ### Local
 ```bash
-git clone https://github.com/YOUR_USERNAME/drone-twin.git
+git clone https://github.com/GayatriJaltare/drone-twin.git
 cd drone-twin
 pip install -r requirements.txt
 ```
